@@ -1,0 +1,20 @@
+<div class="container mt-5">
+    <div class="row">
+      <div class="col-md-4 mb-4" *ngFor="let A of products">
+
+         <div class="card  ">
+      <div class="img-box">
+        <img [src]="A.img" class="card-img-top" alt="{{A.name}}">
+         </div>
+      <div class="card-body">
+        <h5>{{ A.name }}</h5>
+        <p>{{ A.category }}</p>
+        <p>₹ {{ A.price }}</p>
+        <p>⭐<span class="badge bg-success"> {{ A.rating }}</span></p>
+      </div>
+   
+      </div>
+  </div>
+
+      </div>
+    </div>

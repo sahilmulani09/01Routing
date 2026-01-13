@@ -1,0 +1,19 @@
+<div class="container mt-5">
+    <div class="row">
+      <div class="col-md-4 mb-4" *ngFor="let A of User">
+
+        
+      <div class="img-box">
+  <img [src]="A.img" class="card-img-top" alt="{{ A.name }}">
+
+  <p class="img-text name">{{ A.name }}</p>
+  <p class="img-text profession">{{ A.Proffesion }}</p>
+  <p class="img-text mobile">📞 {{ A.MobileNo }}</p>
+</div>
+
+  
+     
+  </div>
+
+      </div>
+    </div>
